@@ -20,7 +20,7 @@ Catch security problems and drift in Terraform and OpenTofu before you apply. Ru
 
 [Documentation](https://cloudgrains.com/docs/infra-guide)
 
-### [Monitoring Pack](https://github.com/cloudgrains/devops-moniotring-package)
+### [Monitoring Pack](https://github.com/cloudgrains/monitoring-pack)
 
 Self-hosted website and SSL monitoring for Kubernetes. One Helm chart with Prometheus, Grafana and Alertmanager, 14 alert rules and a ready-made dashboard.
 
