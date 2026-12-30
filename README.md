@@ -81,4 +81,4 @@ We find what is idle or oversized and show you what is worth changing.
 
 Tell us what you are building and where you are stuck. The first conversation is free.
 
-Write to **[hello@cloudgrains.com](mailto:hello@cloudgrains.com)** or visit **[cloudgrains.com](https://cloudgrains.com)**. We also write about DevOps on [our blog](https://cloudgrains.com/dev-blogs) and [DEV](https://dev.to/cloudgrains)
+Write to **[hello@cloudgrains.com](mailto:hello@cloudgrains.com)** or visit **[cloudgrains.com](https://cloudgrains.com)**. We also write about DevOps on [our blog](https://cloudgrains.com/dev-blogs) and [DEV](https://dev.to/cloudgrains).
